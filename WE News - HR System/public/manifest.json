@@ -1,0 +1,41 @@
+{
+  "name": "WE News HR — Attendance",
+  "short_name": "WE HR",
+  "description": "Location-fenced employee attendance, shift management and workforce reporting",
+  "start_url": "/employee",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Check In / Out",
+      "short_name": "Check In",
+      "description": "Jump straight to the check-in screen",
+      "url": "/employee?action=check-in",
+      "icons": [{ "src": "/icons/shortcut-checkin.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Apply for Leave",
+      "short_name": "Leave",
+      "description": "Submit a leave application",
+      "url": "/employee/leave",
+      "icons": [{ "src": "/icons/shortcut-leave.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "My Timesheet",
+      "short_name": "Timesheet",
+      "description": "View attendance history and calendar",
+      "url": "/employee/history",
+      "icons": [{ "src": "/icons/shortcut-history.png", "sizes": "96x96" }]
+    }
+  ]
+}
